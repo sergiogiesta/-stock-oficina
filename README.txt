@@ -1,28 +1,22 @@
-# STOCK OFICINA — PWA inicial
+STOCK OFICINA — PWA V1.0.2 (caixas dinâmicas)
 
-## Conteúdo
-- index.html, styles.css, app.js: aplicação.
-- manifest.webmanifest: configuração instalável.
-- sw.js: cache offline.
+ALTERAÇÕES
+- Inclui caixas A a O, sem omitir G e I.
+- Inclui DISPLAYS, CI'S-A, CI'S-B, CI'S-C e TRANSISTORES-A.
+- Lista de caixas carregada a partir do registo IndexedDB, permitindo acrescentar caixas sem alterar a lista fixa do código.
+- O contador de caixas no painel inicial passa a ser dinâmico.
+- Cache do service worker atualizada para V1.0.2.
 
-## Instalação / teste
-1. Coloque os ficheiros num alojamento HTTPS (por exemplo, GitHub Pages ou outro alojamento estático).
-2. Abra o endereço no Chrome do Android.
-3. Escolha «Instalar aplicação» ou «Adicionar ao ecrã principal».
-4. Abra a aplicação uma vez com Internet; depois os ficheiros principais ficam em cache para utilização offline.
+IMPORTANTE
+- Esta atualização não importa componentes nem apaga dados existentes.
+- As antigas designações CX_TRANSISTORES_01, CX_TRANSISTORES_02 e CAIXA_CIRCUITOS_INTEGRADOS_02 não são criadas.
+- Os dados permanecem locais no navegador/dispositivo. Faça sempre backup JSON antes de atualizar.
 
-Também pode testar num computador com servidor local. Service workers e instalação PWA exigem HTTPS ou localhost.
+PUBLICAÇÃO
+1. Faça uma cópia de segurança JSON da aplicação atual.
+2. Extraia o conteúdo desta pasta para o repositório GitHub Pages, substituindo os ficheiros antigos.
+3. Publique a atualização.
+4. No Android, abra a aplicação com Internet e atualize/recarregue; se necessário feche e volte a abrir para renovar a cache.
+5. Confirme no painel que aparecem 20 caixas.
 
-## Dados
-Os dados são guardados no IndexedDB do navegador/dispositivo. Utilize regularmente «Backup > Exportar JSON».
-A importação JSON aceita ficheiros exportados por esta aplicação. A opção «Substituir tudo» apaga os dados locais antes da importação.
-
-## Limitações desta primeira versão
-- As caixas A, B, C, D, E, F, H, J, K, L, M, N e O são pré-criadas, mas os componentes não são inventados nem pré-carregados.
-- A posição é texto livre; a aplicação avisa se a mesma posição da mesma caixa já estiver associada a outro componente.
-- As fotografias são guardadas como dados locais; imagens grandes ocupam espaço.
-- A sincronização entre dispositivos, leitura de códigos QR/barras, histórico detalhado e edição de configuração de compartimentos ficam para fases seguintes.
-- Não limpe os dados do Chrome sem exportar uma cópia de segurança.
-
-## Importante
-Esta é uma versão inicial funcional para testes, não uma versão final validada. Teste com alguns registos fictícios antes de importar ou introduzir todo o inventário real.
+Esta versão prepara a estrutura de caixas. A importação dos componentes será feita numa fase posterior, após validação do inventário mestre.
