@@ -20,3 +20,11 @@ PUBLICAÇÃO
 5. Confirme no painel que aparecem 20 caixas.
 
 Esta versão prepara a estrutura de caixas. A importação dos componentes será feita numa fase posterior, após validação do inventário mestre.
+
+
+STOCK OFICINA V1.1 — FOTOGRAFIAS
+- Adicionar fotografia na ficha do componente através do seletor de imagem/câmara do dispositivo.
+- As imagens são redimensionadas para um máximo de 1400 px e convertidas para JPEG antes de guardar.
+- As fotografias são guardadas no campo photo do componente (Data URL) na IndexedDB.
+- A exportação JSON já inclui o campo photo; a importação restaura-o com o respetivo componente.
+- Limite de ficheiro original: 20 MB; o ficheiro guardado é comprimido.
